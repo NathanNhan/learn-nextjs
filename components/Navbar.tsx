@@ -2,11 +2,11 @@ const Navbar = () => {
     return ( 
         <nav>
             <div className="logo">
-                <h1>trongnhandev</h1>
+                <h1>Trong Nhan Dev</h1>
             </div>
-            <a href="">Home</a>
-            <a href="">Blog</a>
-            <a href="">About</a>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
         </nav>
      );
 }

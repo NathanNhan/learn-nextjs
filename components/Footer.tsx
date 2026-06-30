@@ -1,7 +1,7 @@
 const Footer = () => {
     return ( 
         <div>
-            <p>Copyright trongnhandev 2026</p>
+            <p>Trong Nhan Dev @2026</p>
         </div>
      );
 }
