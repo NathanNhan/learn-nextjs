@@ -1,12 +1,21 @@
+import Link from "next/link";
+
 const Navbar = () => {
     return ( 
         <nav>
             <div className="logo">
                 <h1>Trong Nhan Dev</h1>
             </div>
-            <a href="/">Home</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
+            <Link href="/">
+             Home
+            </Link>
+            <Link href="/about">
+             About
+            </Link>
+            <Link href="/blog">
+             Blog
+            </Link>
+            
         </nav>
      );
 }
