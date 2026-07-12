@@ -1,10 +1,13 @@
-
-export default function Home() { 
-    return (
+import Link from 'next/link';
+import styles from './styles/Home.module.css';
+export default function Home() {
+  return (
     <div>
-    
-    <h1>Hello, Next.js!</h1>
-    
+      <h1 className={styles.title}>Hello, Next.js!</h1>
+      <p className={styles.text}>Welcome to your Next.js application.</p>
+      <Link className={styles.btn} href="/about">
+        Learn More
+      </Link>
     </div>
   );
 }
