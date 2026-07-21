@@ -1,10 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const Navbar = () => {
     return ( 
         <nav>
             <div className="logo">
-                <h1>Trong Nhan Dev</h1>
+                <Image alt="trongnhandev" src="/logo-1.png" width={135} height={55} />
             </div>
             <Link href="/">
              Home

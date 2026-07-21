@@ -29,13 +29,15 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      
-      <body className="min-h-full flex flex-col">
-      <div className="content">
-      <Navbar />
-        {children}
-      <Footer />
-      </div>
+
+      <body className="min-h-full flex flex-col" cz-shortcut-listen="true">
+        <div className="content">
+          <Navbar />
+          <div className="container">
+            {children}
+          </div>
+          <Footer />
+        </div>
       </body>
     </html>
   );

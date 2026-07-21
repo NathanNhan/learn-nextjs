@@ -4,6 +4,11 @@ body {
   background: #f2f2f2;
   color: #ad7676;
   font-family: "Nunito";
+
+}
+
+.container {
+  height: 70vh;
 }
 
 a {
@@ -23,6 +28,7 @@ nav {
   justify-content: flex-end;
   align-items: flex-end;
   border-bottom: 1px solid #ddd;
+  height: 15vh;
 }
 
 nav a {
@@ -33,6 +39,8 @@ nav .logo {
   margin-right: auto;
 }
 
+
+
 footer {
   display: block;
   text-align: center;
@@ -40,4 +48,5 @@ footer {
   margin-top: 60px;
   color: #777;
   border-top: 1px solid #eaeaea;
+  height: 10vh;
 }
