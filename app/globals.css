@@ -7,10 +7,6 @@ body {
 
 }
 
-.container {
-  height: 70vh;
-}
-
 a {
   color: #333;
   text-decoration: none;
@@ -48,5 +44,5 @@ footer {
   margin-top: 60px;
   color: #777;
   border-top: 1px solid #eaeaea;
-  height: 10vh;
+ 
 }

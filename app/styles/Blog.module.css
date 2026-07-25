@@ -1,0 +1,12 @@
+.blogContainerList {
+    list-style: none;
+    padding: 10px 20px;
+    background-color: #FFFF;
+    margin-block: 20px;
+    border-left: 3px solid #fff;
+    transition: all 1s ease-in-out;
+}
+
+.blogContainerList:hover {
+    border-left: 7px solid blue;
+}
