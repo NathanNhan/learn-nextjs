@@ -1,15 +1,15 @@
 import Link from "next/link";
 import styles from "../styles/Blog.module.css";
+import { getAllBlogs } from "../lib/posts";
 
 const Blog = async () => {
-    const res = await fetch("https://trongnhandev.com/wp-json/wp/v2/posts");
-    const data = await res.json();
+    const data = await getAllBlogs();
     return (
         <ul>
             {
                 data.map((item: any) => (
                     <li className={styles.blogContainerList} key={item.id}>
-                        <Link href={item.link}>
+                        <Link href={"/blog/" + item.id}>
                             <h3>{item.title.rendered}</h3>
                         </Link>
                     </li>

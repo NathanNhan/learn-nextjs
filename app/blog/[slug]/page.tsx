@@ -1,5 +1,27 @@
-const BlogDetail = () => {
-    return ( <h1>Blog Details!</h1> );
+
+import { getDetailBlog } from "@/app/lib/posts";
+
+
+const BlogDetail = async ({
+    params,
+}: {
+    params: Promise<{ slug: string }>
+}) => {
+    const { slug } = await params
+    //get data for blog detail
+    const post = await getDetailBlog(slug);
+    const { title, content } = post;
+
+    
+
+
+return (
+    
+    <div className="content" suppressHydrationWarning={true}>
+        <h1 dangerouslySetInnerHTML={{ __html: title.rendered }}></h1>
+        <p dangerouslySetInnerHTML={{ __html: content.rendered }}></p>
+    </div>
+);
 }
- 
+
 export default BlogDetail;

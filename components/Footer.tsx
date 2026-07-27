@@ -1,8 +1,8 @@
 const Footer = () => {
     return ( 
-        <div>
+        <footer>
             <p>Trong Nhan Dev @2026</p>
-        </div>
+        </footer>
      );
 }
  
