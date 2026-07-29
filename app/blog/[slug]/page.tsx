@@ -19,7 +19,7 @@ return (
     
     <div className="content" suppressHydrationWarning={true}>
         <h1 dangerouslySetInnerHTML={{ __html: title.rendered }}></h1>
-        <p dangerouslySetInnerHTML={{ __html: content.rendered }}></p>
+        <div dangerouslySetInnerHTML={{ __html: content.rendered }}></div>
     </div>
 );
 }
